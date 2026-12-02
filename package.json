@@ -10,9 +10,9 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@tailwindcss/postcss": "^4.3.5",
     "@types/downloadjs": "^1.4.3",
     "@types/node": "^26.6.11",
-    "autoprefixer": "^10.7.0",
     "eslint": "^10.15.0",
     "postcss": "^8.5.33",
     "prettier": "^3.10.1",
