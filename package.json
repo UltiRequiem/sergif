@@ -13,7 +13,7 @@
     "@tailwindcss/postcss": "^4.3.5",
     "@types/downloadjs": "^1.4.3",
     "@types/node": "^26.6.11",
-    "eslint": "^10.15.0",
+    "eslint": "^10.16.0",
     "postcss": "^8.5.33",
     "prettier": "^3.10.2",
     "tailwindcss": "^4.3.5",
