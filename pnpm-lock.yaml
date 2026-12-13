@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       '@ultirequiem/tixte':
-        specifier: ^1.0.11
-        version: 1.0.11
+        specifier: ^1.0.12
+        version: 1.0.12
       downloadjs:
         specifier: ^1.4.7
         version: 1.4.7
@@ -600,8 +600,8 @@ packages:
     resolution: {integrity: sha512-uuz/zMKujKQzgU4k5ehS/H85l1tWgRq6W4Lk2YsQqPeNwM4YuiP1ri/jlhow3UZvGOdbVuphzKLojMml5YTEJQ==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
 
-  '@ultirequiem/tixte@1.0.11':
-    resolution: {integrity: sha512-UbeCKNnHWbLS9sEEJbS8eBAAlrrkBh8Hw84jRRCZP1UmrlOm//+eust/pjRA/NWxz7n+APTYCqrfP+mXvpC/QA==}
+  '@ultirequiem/tixte@1.0.12':
+    resolution: {integrity: sha512-7ugCAIQ3uJPoLMc0RSVs0sbtFhQ9jRS1nxlT2/WmhmaGVTt3cKTezhaJBT2fNuzX8oYibh4EiLV2hTc6yZ5D1A==}
     engines: {node: '>=20'}
 
   acorn-jsx@5.3.2:
@@ -1438,7 +1438,7 @@ snapshots:
       '@typescript-eslint/types': 8.75.0
       eslint-visitor-keys: 5.0.1
 
-  '@ultirequiem/tixte@1.0.11': {}
+  '@ultirequiem/tixte@1.0.12': {}
 
   acorn-jsx@5.3.2(acorn@8.19.0):
     dependencies:
