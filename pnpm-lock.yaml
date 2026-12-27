@@ -185,8 +185,8 @@ importers:
         specifier: ^5.6.2
         version: 5.6.2
       sweetalert2:
-        specifier: ^11.26.28
-        version: 11.26.28
+        specifier: ^11.26.29
+        version: 11.26.29
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -999,8 +999,8 @@ packages:
     resolution: {integrity: sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw==}
     engines: {node: '>=8'}
 
-  sweetalert2@11.26.28:
-    resolution: {integrity: sha512-UCLlliU5dgAT9BKnCFYVd320uZukb219WyZQD+Tg441FSlR0YekSK25iPr0BaZqQ5Wjbj2ypku72dyEcPaK8lw==}
+  sweetalert2@11.26.29:
+    resolution: {integrity: sha512-1WXnEPNP+W0JE4n0S+fHXVlrVvudyF+SqfBCHP8x8gSsjWaaM+CsvTvRN0QrULZeznOUZC+34SEIq9bMli8F7g==}
 
   tailwindcss@4.3.5:
     resolution: {integrity: sha512-FcQk9BuffmEHJP2G0XmB2SplU1aLTI7j07Kunk+U74Ny+XiWOtzXz9aujFZ/avntw1e2cOv/3PkgzflQ7gX2vQ==}
@@ -1800,7 +1800,7 @@ snapshots:
       has-flag: 4.0.0
     optional: true
 
-  sweetalert2@11.26.28: {}
+  sweetalert2@11.26.29: {}
 
   tailwindcss@4.3.5: {}
 
