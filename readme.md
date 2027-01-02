@@ -7,7 +7,6 @@
 
 🥳 Record GIFs with your Webcam and share them with your friends
 
-[I wrote a blog explaining how I built this](https://blog.ultirequiem.com/sergif)!
 
 You can visit the site on 👇
 
